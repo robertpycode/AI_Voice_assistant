@@ -1,0 +1,19 @@
+Copyright (c) 2026 [Robert Osei Bonsu Junior]. All rights reserved.
+
+This software and its source code are proprietary and confidential. No part of
+it may be used, copied, modified, merged, published, distributed, sublicensed,
+or sold without the prior written permission of the copyright holder.
+
+Access to this repository, in whole or in part, does not grant any license or
+right to use the software. Any use of the software requires a separate written
+agreement with the copyright holder.
+
+Third-party components used by this software (such as dotenv, ws and twilio)
+remain subject to their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

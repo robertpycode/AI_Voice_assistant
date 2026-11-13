@@ -5,6 +5,7 @@
   "main": "server.js",
   "type": "module",
   "private": true,
+  "license": "UNLICENSED",
   "scripts": {
     "start": "node server.js"
   },
