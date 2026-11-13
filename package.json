@@ -1,0 +1,19 @@
+{
+  "name": "voice-assistant",
+  "version": "1.0.0",
+  "description": "Phone receptionist: Twilio Voice and the OpenAI Realtime API",
+  "main": "server.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "twilio": "^6.3.0",
+    "ws": "^8.23.0"
+  }
+}
